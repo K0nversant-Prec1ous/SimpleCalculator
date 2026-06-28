@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Very Light Grey Base Background (almost white) -->
+    <color name="bg_obsidian">#F5F5F7</color>
+
+    <!-- Soft, clean White Keypads -->
+    <color name="key_slate">#FFFFFF</color>
+    <color name="key_scientific">#F0F0F3</color>
+
+    <!-- Bright, Professional Royal Indigo for Clear/Equals/Operations -->
+    <color name="accent_amber">#4338CA</color>
+
+    <!-- Crisp Soft Indigo/Teal for Scientific Text & Accents -->
+    <color name="accent_teal">#6366F1</color>
+
+    <!-- Primary Text (Dark for high contrast on light) -->
+    <color name="text_muted">#1F2937</color>
+    <color name="text_light">#4B5563</color>
+</resources>
